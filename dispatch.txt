@@ -1,0 +1,10 @@
+INTERCEPTED DISPATCH
+====================
+Machine:         Enigma I, reflector B
+Rotors:          three of I, II, III, IV, V are installed (order unknown)
+Ring settings:   I S O   (left to right)
+Plugboard:       CE DW FJ GS HM KZ NP OY RV TX
+Start positions: unknown
+
+Ciphertext:
+LGDCJ WIOHH UQPUQ TFPZX KCCWV GAWNY NHL
