@@ -14,7 +14,7 @@ Files: dispatch.txt (settings and ciphertext) and enigma.py (a working simulator
 - `enigma.py`
 
 ## Flag format
-Flags look like `CTF{some_words_here}`. Submit the whole flag, including `CTF{` and `}`,
+Flags look like `ARGHYA{some_words_here}`. Submit the whole flag, including `CTF{` and `}`,
 on the scoring platform. Flags for this challenge are case-insensitive.
 
 ## Notes
